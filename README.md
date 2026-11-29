@@ -27,20 +27,29 @@ Các thuật toán học máy không giám sát (Unsupervised Learning).
 Xây dựng và huấn luyện mô hình học máy.
 Đánh giá và tối ưu hiệu suất mô hình.
 Thực hành giải quyết các bài toán học máy thực tế.
-Cấu trúc thư mục
-text
+```text
 TH-Hoc-May/
 │
 ├── README.md
 │
-├── BaiTapTuan1/
+├── Buoi_01/
 │   └── Bai_thuc_hanh.ipynb
 │
-├── 2001240290_LuuTrongNgan_BTTrenLop_Tuan2/
+├── Buoi_02/
 │   └── Bai_thuc_hanh.ipynb
 │
-├── 2001240290_LuuTrongNgan_BTVN_Tuan2/
-   └── Bai_thuc_hanh.ipynb
+├── Buoi_03/
+│   └── Bai_thuc_hanh.ipynb
+│
+├── Bai_tap/
+│   └── Bai_tap.ipynb
+│
+├── Dataset/
+│   └── data.csv
+│
+└── Bao_cao/
+    └── Bao_cao.pdf
+
 
 
 
